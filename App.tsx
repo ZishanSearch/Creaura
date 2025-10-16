@@ -103,7 +103,7 @@ const App: React.FC = () => {
   return (
     <div className="bg-slate-50 min-h-screen font-sans text-gray-800 flex flex-col items-center justify-center p-4 sm:p-6">
       <main className="w-full max-w-4xl mx-auto flex flex-col items-center text-center">
-        <header className="mb-8">
+        <header className="mb-8 flex flex-col items-center">
           <h1 className="text-6xl sm:text-7xl font-bold tracking-tight text-gray-900">
             Creaura
           </h1>
